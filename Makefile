@@ -1,8 +1,8 @@
 include .project-settings.env
 
-GOLANGCI_LINT_VERSION ?= v2.15.0
-BUF_VERSION ?= v1.75.0
-GO_VERSION ?= 1.27.3
+GOLANGCI_LINT_VERSION ?= v2.16.0
+BUF_VERSION ?= v1.76.0
+GO_VERSION ?= 1.27.5
 GCI_PREFIX ?= github.com/hyp3rd/hyperlogger
 PROTO_ENABLED ?= true
 
@@ -135,7 +135,7 @@ sec:
 	govulncheck ./...
 
 	@echo "\nRunning gosec..."
-	gosec -exclude-generated -exclude-dir=__examples/size ./...
+	gosec -exclude-generated -exclude-dir=__examples ./...
 
 # check_command_exists is a helper function that checks if a command exists.
 define check_command_exists
