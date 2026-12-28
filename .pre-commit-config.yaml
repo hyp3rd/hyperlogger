@@ -27,11 +27,11 @@ repos:
         types: [file, yaml]
         entry: yamllint --strict -f parsable
   - repo: https://github.com/hadolint/hadolint
-    rev: v2.15.1
+    rev: v2.18.0
     hooks:
       - id: hadolint-docker
   - repo: https://github.com/streetsidesoftware/cspell-cli
-    rev: v10.2.0
+    rev: v10.7.0
     hooks:
       # Spell check changed files
       - id: cspell
